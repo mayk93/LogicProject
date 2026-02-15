@@ -1,0 +1,20 @@
+Technical Requirements:
+
+The implementation should provide a complete proof of the specified
+main result, or, for algorithmic projects, a functional and usable
+implementation.
+
+-> The implementation is in the `UniquenessOfType.lean` file
+
+○ The code must compile without errors.
+
+-> It does ( Both in VisualStudio and by running `lake build` and `lake env lean UniquenessOfType.lean` )
+
+○ The submission must include concise documentation describing the
+file structure as well as the main theorems and definitions.
+
+-> The documentation and definitions are in the `documentation.txt` file
+
+A presentation of the Lean implementation during the exam session.
+
+-> The presenetation is in the presentation.ppt file

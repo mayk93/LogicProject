@@ -1,0 +1,10 @@
+name = "LogicProject"
+version = "0.1.0"
+defaultTargets = ["logicproject"]
+
+[[lean_lib]]
+name = "LogicProject"
+
+[[lean_exe]]
+name = "logicproject"
+root = "Main"
